@@ -1,0 +1,101 @@
+System,n_tasks,hallucination_rate_pct
+BART (multi-doc input),1,0.0
+BART (multi-doc input),2,2.985074626865672
+BART (multi-doc input),3,4.166666666666667
+BART (multi-doc input),4,7.2
+BART (multi-doc input),5,7.092198581560283
+BART (multi-doc input),6,6.172839506172839
+BART (multi-doc input),7,5.376344086021505
+BART (multi-doc input),8,5.314009661835748
+BART (multi-doc input),9,5.882352941176471
+BART (multi-doc input),10,5.416666666666667
+BART (multi-doc input),11,5.7915057915057915
+BART (multi-doc input),12,5.357142857142857
+BART (multi-doc input),13,5.2805280528052805
+BART (multi-doc input),14,5.198776758409786
+BART (multi-doc input),15,5.475504322766571
+BART (multi-doc input),16,5.248618784530387
+BART (multi-doc input),17,5.2493438320209975
+BART (multi-doc input),18,5.797101449275362
+BART (multi-doc input),19,5.773672055427252
+BART (multi-doc input),20,6.651884700665189
+w/o Multi-Criteria,1,0.0
+w/o Multi-Criteria,2,0.0
+w/o Multi-Criteria,3,0.0
+w/o Multi-Criteria,4,0.0
+w/o Multi-Criteria,5,0.0
+w/o Multi-Criteria,6,0.0
+w/o Multi-Criteria,7,0.0
+w/o Multi-Criteria,8,0.0
+w/o Multi-Criteria,9,0.0
+w/o Multi-Criteria,10,0.0
+w/o Multi-Criteria,11,0.0
+w/o Multi-Criteria,12,0.0
+w/o Multi-Criteria,13,0.0
+w/o Multi-Criteria,14,0.0
+w/o Multi-Criteria,15,0.0
+w/o Multi-Criteria,16,0.0
+w/o Multi-Criteria,17,0.0
+w/o Multi-Criteria,18,0.0
+w/o Multi-Criteria,19,0.0
+w/o Multi-Criteria,20,0.0
+w/o Fusion,1,0.0
+w/o Fusion,2,0.0
+w/o Fusion,3,0.0
+w/o Fusion,4,0.0
+w/o Fusion,5,0.0
+w/o Fusion,6,0.0
+w/o Fusion,7,0.0
+w/o Fusion,8,0.0
+w/o Fusion,9,0.0
+w/o Fusion,10,0.0
+w/o Fusion,11,0.0
+w/o Fusion,12,0.0
+w/o Fusion,13,0.0
+w/o Fusion,14,0.0
+w/o Fusion,15,0.0
+w/o Fusion,16,0.0
+w/o Fusion,17,0.0
+w/o Fusion,18,0.0
+w/o Fusion,19,0.0
+w/o Fusion,20,0.5405405405405406
+w/o Refinement,1,0.0
+w/o Refinement,2,0.0
+w/o Refinement,3,0.0
+w/o Refinement,4,0.0
+w/o Refinement,5,0.0
+w/o Refinement,6,0.0
+w/o Refinement,7,0.0
+w/o Refinement,8,0.0
+w/o Refinement,9,0.0
+w/o Refinement,10,0.0
+w/o Refinement,11,0.0
+w/o Refinement,12,0.0
+w/o Refinement,13,0.0
+w/o Refinement,14,0.0
+w/o Refinement,15,0.0
+w/o Refinement,16,0.0
+w/o Refinement,17,0.0
+w/o Refinement,18,0.0
+w/o Refinement,19,0.0
+w/o Refinement,20,0.0
+AdaFusion-RAG (Full),1,0.0
+AdaFusion-RAG (Full),2,0.0
+AdaFusion-RAG (Full),3,0.0
+AdaFusion-RAG (Full),4,0.0
+AdaFusion-RAG (Full),5,0.0
+AdaFusion-RAG (Full),6,0.0
+AdaFusion-RAG (Full),7,0.0
+AdaFusion-RAG (Full),8,0.0
+AdaFusion-RAG (Full),9,0.0
+AdaFusion-RAG (Full),10,0.0
+AdaFusion-RAG (Full),11,0.0
+AdaFusion-RAG (Full),12,0.0
+AdaFusion-RAG (Full),13,0.0
+AdaFusion-RAG (Full),14,0.0
+AdaFusion-RAG (Full),15,0.0
+AdaFusion-RAG (Full),16,0.0
+AdaFusion-RAG (Full),17,0.0
+AdaFusion-RAG (Full),18,0.0
+AdaFusion-RAG (Full),19,0.0
+AdaFusion-RAG (Full),20,0.0

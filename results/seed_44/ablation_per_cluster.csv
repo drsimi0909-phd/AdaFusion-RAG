@@ -1,0 +1,101 @@
+System,task_id,claims,unsupported
+BART (multi-doc input),MD000,43,0
+BART (multi-doc input),MD001,24,2
+BART (multi-doc input),MD002,29,2
+BART (multi-doc input),MD003,29,5
+BART (multi-doc input),MD004,16,1
+BART (multi-doc input),MD005,21,0
+BART (multi-doc input),MD006,24,0
+BART (multi-doc input),MD007,21,1
+BART (multi-doc input),MD008,14,2
+BART (multi-doc input),MD009,19,0
+BART (multi-doc input),MD010,19,2
+BART (multi-doc input),MD011,21,0
+BART (multi-doc input),MD012,23,1
+BART (multi-doc input),MD013,24,1
+BART (multi-doc input),MD014,20,2
+BART (multi-doc input),MD015,15,0
+BART (multi-doc input),MD016,19,1
+BART (multi-doc input),MD017,33,4
+BART (multi-doc input),MD018,19,1
+BART (multi-doc input),MD019,18,5
+w/o Multi-Criteria,MD000,13,0
+w/o Multi-Criteria,MD001,23,0
+w/o Multi-Criteria,MD002,15,0
+w/o Multi-Criteria,MD003,10,0
+w/o Multi-Criteria,MD004,16,0
+w/o Multi-Criteria,MD005,25,0
+w/o Multi-Criteria,MD006,18,0
+w/o Multi-Criteria,MD007,16,0
+w/o Multi-Criteria,MD008,21,0
+w/o Multi-Criteria,MD009,16,0
+w/o Multi-Criteria,MD010,13,0
+w/o Multi-Criteria,MD011,21,0
+w/o Multi-Criteria,MD012,14,0
+w/o Multi-Criteria,MD013,14,0
+w/o Multi-Criteria,MD014,19,0
+w/o Multi-Criteria,MD015,11,0
+w/o Multi-Criteria,MD016,15,0
+w/o Multi-Criteria,MD017,28,0
+w/o Multi-Criteria,MD018,24,0
+w/o Multi-Criteria,MD019,11,0
+w/o Fusion,MD000,14,0
+w/o Fusion,MD001,26,0
+w/o Fusion,MD002,19,0
+w/o Fusion,MD003,20,0
+w/o Fusion,MD004,21,0
+w/o Fusion,MD005,15,0
+w/o Fusion,MD006,15,0
+w/o Fusion,MD007,17,0
+w/o Fusion,MD008,20,0
+w/o Fusion,MD009,15,0
+w/o Fusion,MD010,12,0
+w/o Fusion,MD011,17,0
+w/o Fusion,MD012,37,0
+w/o Fusion,MD013,18,0
+w/o Fusion,MD014,20,0
+w/o Fusion,MD015,9,0
+w/o Fusion,MD016,15,0
+w/o Fusion,MD017,16,0
+w/o Fusion,MD018,27,0
+w/o Fusion,MD019,17,2
+w/o Refinement,MD000,19,0
+w/o Refinement,MD001,29,0
+w/o Refinement,MD002,22,0
+w/o Refinement,MD003,15,0
+w/o Refinement,MD004,13,0
+w/o Refinement,MD005,19,0
+w/o Refinement,MD006,15,0
+w/o Refinement,MD007,16,0
+w/o Refinement,MD008,21,0
+w/o Refinement,MD009,18,0
+w/o Refinement,MD010,21,0
+w/o Refinement,MD011,10,0
+w/o Refinement,MD012,17,0
+w/o Refinement,MD013,8,0
+w/o Refinement,MD014,13,0
+w/o Refinement,MD015,14,0
+w/o Refinement,MD016,17,0
+w/o Refinement,MD017,26,0
+w/o Refinement,MD018,27,0
+w/o Refinement,MD019,13,0
+AdaFusion-RAG (Full),MD000,15,0
+AdaFusion-RAG (Full),MD001,27,0
+AdaFusion-RAG (Full),MD002,17,0
+AdaFusion-RAG (Full),MD003,11,0
+AdaFusion-RAG (Full),MD004,13,0
+AdaFusion-RAG (Full),MD005,16,0
+AdaFusion-RAG (Full),MD006,17,0
+AdaFusion-RAG (Full),MD007,11,0
+AdaFusion-RAG (Full),MD008,18,0
+AdaFusion-RAG (Full),MD009,14,0
+AdaFusion-RAG (Full),MD010,18,0
+AdaFusion-RAG (Full),MD011,15,0
+AdaFusion-RAG (Full),MD012,17,0
+AdaFusion-RAG (Full),MD013,13,0
+AdaFusion-RAG (Full),MD014,17,0
+AdaFusion-RAG (Full),MD015,18,0
+AdaFusion-RAG (Full),MD016,13,0
+AdaFusion-RAG (Full),MD017,19,0
+AdaFusion-RAG (Full),MD018,24,0
+AdaFusion-RAG (Full),MD019,14,0

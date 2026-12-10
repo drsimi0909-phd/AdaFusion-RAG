@@ -1,0 +1,2 @@
+CitationPrecision,CitationRecall,CitationF1,CitationCoverage,n_claims,n_verified_claims,n_claims_with_citation,n_citations_correct
+0.0,0.0,0.0,0.0,524,500,0,0

@@ -1,0 +1,101 @@
+System,n_tasks,hallucination_rate_pct
+BART (multi-doc input),1,0.0
+BART (multi-doc input),2,2.985074626865672
+BART (multi-doc input),3,4.166666666666667
+BART (multi-doc input),4,7.2
+BART (multi-doc input),5,7.092198581560283
+BART (multi-doc input),6,6.172839506172839
+BART (multi-doc input),7,5.376344086021505
+BART (multi-doc input),8,5.314009661835748
+BART (multi-doc input),9,5.882352941176471
+BART (multi-doc input),10,5.416666666666667
+BART (multi-doc input),11,5.7915057915057915
+BART (multi-doc input),12,5.357142857142857
+BART (multi-doc input),13,5.2805280528052805
+BART (multi-doc input),14,5.198776758409786
+BART (multi-doc input),15,5.475504322766571
+BART (multi-doc input),16,5.248618784530387
+BART (multi-doc input),17,5.511811023622047
+BART (multi-doc input),18,5.797101449275362
+BART (multi-doc input),19,5.773672055427252
+BART (multi-doc input),20,6.651884700665189
+w/o Multi-Criteria,1,23.333333333333332
+w/o Multi-Criteria,2,12.068965517241379
+w/o Multi-Criteria,3,9.090909090909092
+w/o Multi-Criteria,4,8.333333333333334
+w/o Multi-Criteria,5,7.608695652173913
+w/o Multi-Criteria,6,5.2631578947368425
+w/o Multi-Criteria,7,4.666666666666667
+w/o Multi-Criteria,8,4.166666666666667
+w/o Multi-Criteria,9,3.7837837837837838
+w/o Multi-Criteria,10,3.553299492385787
+w/o Multi-Criteria,11,3.2863849765258215
+w/o Multi-Criteria,12,3.056768558951965
+w/o Multi-Criteria,13,2.880658436213992
+w/o Multi-Criteria,14,2.7559055118110236
+w/o Multi-Criteria,15,2.5925925925925926
+w/o Multi-Criteria,16,2.5
+w/o Multi-Criteria,17,2.3972602739726026
+w/o Multi-Criteria,18,2.2222222222222223
+w/o Multi-Criteria,19,2.023121387283237
+w/o Multi-Criteria,20,1.9125683060109289
+w/o Fusion,1,0.0
+w/o Fusion,2,0.0
+w/o Fusion,3,0.0
+w/o Fusion,4,1.0309278350515463
+w/o Fusion,5,0.8849557522123894
+w/o Fusion,6,0.78125
+w/o Fusion,7,0.704225352112676
+w/o Fusion,8,1.8404907975460123
+w/o Fusion,9,1.6129032258064515
+w/o Fusion,10,1.4851485148514851
+w/o Fusion,11,1.4018691588785046
+w/o Fusion,12,1.3333333333333333
+w/o Fusion,13,1.2345679012345678
+w/o Fusion,14,1.5267175572519085
+w/o Fusion,15,1.4285714285714286
+w/o Fusion,16,1.36986301369863
+w/o Fusion,17,1.3071895424836601
+w/o Fusion,18,1.2461059190031152
+w/o Fusion,19,1.1396011396011396
+w/o Fusion,20,1.092896174863388
+w/o Refinement,1,0.0
+w/o Refinement,2,0.0
+w/o Refinement,3,0.0
+w/o Refinement,4,0.0
+w/o Refinement,5,0.0
+w/o Refinement,6,0.0
+w/o Refinement,7,0.0
+w/o Refinement,8,0.0
+w/o Refinement,9,0.0
+w/o Refinement,10,0.0
+w/o Refinement,11,0.0
+w/o Refinement,12,0.0
+w/o Refinement,13,0.0
+w/o Refinement,14,0.0
+w/o Refinement,15,0.0
+w/o Refinement,16,0.0
+w/o Refinement,17,0.0
+w/o Refinement,18,0.0
+w/o Refinement,19,0.0
+w/o Refinement,20,0.0
+AdaFusion-RAG (Full),1,0.0
+AdaFusion-RAG (Full),2,0.0
+AdaFusion-RAG (Full),3,0.0
+AdaFusion-RAG (Full),4,0.0
+AdaFusion-RAG (Full),5,0.0
+AdaFusion-RAG (Full),6,0.0
+AdaFusion-RAG (Full),7,0.0
+AdaFusion-RAG (Full),8,0.6451612903225806
+AdaFusion-RAG (Full),9,0.5780346820809249
+AdaFusion-RAG (Full),10,0.5076142131979695
+AdaFusion-RAG (Full),11,0.4784688995215311
+AdaFusion-RAG (Full),12,0.44052863436123346
+AdaFusion-RAG (Full),13,0.41841004184100417
+AdaFusion-RAG (Full),14,0.39215686274509803
+AdaFusion-RAG (Full),15,0.37593984962406013
+AdaFusion-RAG (Full),16,0.35714285714285715
+AdaFusion-RAG (Full),17,0.3389830508474576
+AdaFusion-RAG (Full),18,0.3246753246753247
+AdaFusion-RAG (Full),19,0.29850746268656714
+AdaFusion-RAG (Full),20,0.2857142857142857
