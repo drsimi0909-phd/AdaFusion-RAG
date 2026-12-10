@@ -1,0 +1,7 @@
+{
+  "python_version": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "environment": "Google Colab",
+  "gpu": "Tesla T4",
+  "note": "Environment captured during release packaging."
+}

@@ -1,0 +1,253 @@
+Table,System,Metric,Seed,Value
+Task B,BART (multi-doc input),ROUGE-1,42,0.359546683765605
+Task B,AdaFusion-RAG,ROUGE-1,42,0.2574387569217197
+Task B,BART (multi-doc input),ROUGE-2,42,0.1048040173039053
+Task B,AdaFusion-RAG,ROUGE-2,42,0.0644389792526956
+Task B,BART (multi-doc input),ROUGE-L,42,0.1747635653005525
+Task B,AdaFusion-RAG,ROUGE-L,42,0.1389913545057673
+Task B,BART (multi-doc input),BLEU,42,0.0278775869334999
+Task B,AdaFusion-RAG,BLEU,42,0.004970383630881
+Task B,BART (multi-doc input),METEOR,42,0.1639301976208697
+Task B,AdaFusion-RAG,METEOR,42,0.1068632594125672
+Task B,BART (multi-doc input),BERTScore-F1,42,0.6242332140604655
+Task B,AdaFusion-RAG,BERTScore-F1,42,0.5928129911422729
+Task B,BART (multi-doc input),HallucinationRate,42,0.0538922155688622
+Task B,AdaFusion-RAG,HallucinationRate,42,0.0038610038610038
+Task B,BART (multi-doc input),FactScore*,42,0.9461077844311376
+Task B,AdaFusion-RAG,FactScore*,42,0.996138996138996
+Task B,BART (multi-doc input),QAFactEval*,42,0.4348890035923366
+Task B,AdaFusion-RAG,QAFactEval*,42,0.2983597860017877
+Task B,BART (multi-doc input),FactualConsistency,42,0.9461077844311376
+Task B,AdaFusion-RAG,FactualConsistency,42,0.9394735338620788
+Task B,AdaFusion-RAG,CitationPrecision,42,0.0
+Task B,AdaFusion-RAG,CitationF1,42,0.0
+Task B,BART (multi-doc input),Precision@K†,42,1.0
+Task B,AdaFusion-RAG,Precision@K†,42,0.9266666666666666
+Task A,BART (re-trained),ROUGE-1,42,0.4932635979784409
+Task A,AdaFusion-RAG,ROUGE-1,42,0.3849749524813936
+Task A,BART (re-trained),ROUGE-2,42,0.1743168916121341
+Task A,AdaFusion-RAG,ROUGE-2,42,0.1025395783535772
+Task A,BART (re-trained),ROUGE-L,42,0.2646705120808047
+Task A,AdaFusion-RAG,ROUGE-L,42,0.2041530487888479
+Task A,BART (re-trained),BLEU,42,0.1188187962255642
+Task A,AdaFusion-RAG,BLEU,42,0.058877441916908
+Task A,BART (re-trained),METEOR,42,0.3470941292987591
+Task A,AdaFusion-RAG,METEOR,42,0.2426605191836457
+Task A,BART (re-trained),BERTScore-F1,42,0.6727793648838997
+Task A,AdaFusion-RAG,BERTScore-F1,42,0.6279774814844131
+Task A,BART (re-trained),HallucinationRate,42,0.0994475138121546
+Task A,AdaFusion-RAG,HallucinationRate,42,0.0152542372881355
+Task A,BART (re-trained),FactScore*,42,0.9005524861878453
+Task A,AdaFusion-RAG,FactScore*,42,0.9847457627118644
+Task A,BART (re-trained),QAFactEval*,42,0.4173395490908389
+Task A,AdaFusion-RAG,QAFactEval*,42,0.2528249809910008
+Task A,BART (re-trained),FactualConsistency,42,0.9005524861878453
+Task A,AdaFusion-RAG,FactualConsistency,42,0.9160803946384526
+Ablation,BART (multi-doc input),ROUGE-1,42,0.3592669310037202
+Ablation,BART (multi-doc input),ROUGE-2,42,0.1056347695908922
+Ablation,BART (multi-doc input),ROUGE-L,42,0.1759778049936107
+Ablation,BART (multi-doc input),BLEU,42,0.0301944225375097
+Ablation,BART (multi-doc input),METEOR,42,0.1639741065132541
+Ablation,BART (multi-doc input),BERTScore-F1,42,0.626289913058281
+Ablation,BART (multi-doc input),HallucinationRate,42,0.0665188470066518
+Ablation,BART (multi-doc input),FactScore*,42,0.933481152993348
+Ablation,w/o Multi-Criteria,ROUGE-1,42,0.2749070175804916
+Ablation,w/o Multi-Criteria,ROUGE-2,42,0.0717126234042054
+Ablation,w/o Multi-Criteria,ROUGE-L,42,0.1479679595387575
+Ablation,w/o Multi-Criteria,BLEU,42,0.0075820631229654
+Ablation,w/o Multi-Criteria,METEOR,42,0.1213774422210057
+Ablation,w/o Multi-Criteria,BERTScore-F1,42,0.6029930412769318
+Ablation,w/o Multi-Criteria,HallucinationRate,42,0.0191256830601092
+Ablation,w/o Multi-Criteria,FactScore*,42,0.9808743169398908
+Ablation,w/o Fusion,ROUGE-1,42,0.2736484317290142
+Ablation,w/o Fusion,ROUGE-2,42,0.0729892140905773
+Ablation,w/o Fusion,ROUGE-L,42,0.1497263987229279
+Ablation,w/o Fusion,BLEU,42,0.007906312391477
+Ablation,w/o Fusion,METEOR,42,0.1201475934375915
+Ablation,w/o Fusion,BERTScore-F1,42,0.6075226455926895
+Ablation,w/o Fusion,HallucinationRate,42,0.0109289617486338
+Ablation,w/o Fusion,FactScore*,42,0.989071038251366
+Ablation,w/o Refinement,ROUGE-1,42,0.2523588551117115
+Ablation,w/o Refinement,ROUGE-2,42,0.0656292273518113
+Ablation,w/o Refinement,ROUGE-L,42,0.1365787820026495
+Ablation,w/o Refinement,BLEU,42,0.0050209171646665
+Ablation,w/o Refinement,METEOR,42,0.1072282597664902
+Ablation,w/o Refinement,BERTScore-F1,42,0.5938027322292327
+Ablation,w/o Refinement,HallucinationRate,42,0.0
+Ablation,w/o Refinement,FactScore*,42,1.0
+Ablation,AdaFusion-RAG (Full),ROUGE-1,42,0.2607196153030112
+Ablation,AdaFusion-RAG (Full),ROUGE-2,42,0.0680890079897956
+Ablation,AdaFusion-RAG (Full),ROUGE-L,42,0.142059719478732
+Ablation,AdaFusion-RAG (Full),BLEU,42,0.0055044535811116
+Ablation,AdaFusion-RAG (Full),METEOR,42,0.1077628851303152
+Ablation,AdaFusion-RAG (Full),BERTScore-F1,42,0.5925658941268921
+Ablation,AdaFusion-RAG (Full),HallucinationRate,42,0.0028571428571428
+Ablation,AdaFusion-RAG (Full),FactScore*,42,0.9971428571428572
+Task B,BART (multi-doc input),ROUGE-1,43,0.3603025971519902
+Task B,AdaFusion-RAG,ROUGE-1,43,0.2638443483657797
+Task B,BART (multi-doc input),ROUGE-2,43,0.1050293365954112
+Task B,AdaFusion-RAG,ROUGE-2,43,0.0685587636543229
+Task B,BART (multi-doc input),ROUGE-L,43,0.175800704547263
+Task B,AdaFusion-RAG,ROUGE-L,43,0.1419261024056726
+Task B,BART (multi-doc input),BLEU,43,0.0278775869334999
+Task B,AdaFusion-RAG,BLEU,43,0.0048849945684187
+Task B,BART (multi-doc input),METEOR,43,0.1639301976208697
+Task B,AdaFusion-RAG,METEOR,43,0.1103609284895782
+Task B,BART (multi-doc input),BERTScore-F1,43,0.6242332140604655
+Task B,AdaFusion-RAG,BERTScore-F1,43,0.6009020467599233
+Task B,BART (multi-doc input),HallucinationRate,43,0.0568862275449101
+Task B,AdaFusion-RAG,HallucinationRate,43,0.003976143141153
+Task B,BART (multi-doc input),FactScore*,43,0.94311377245509
+Task B,AdaFusion-RAG,FactScore*,43,0.9960238568588468
+Task B,BART (multi-doc input),QAFactEval*,43,0.4348890035923366
+Task B,AdaFusion-RAG,QAFactEval*,43,0.2683578077026157
+Task B,BART (multi-doc input),FactualConsistency,43,0.94311377245509
+Task B,AdaFusion-RAG,FactualConsistency,43,0.954965076016698
+Task B,AdaFusion-RAG,CitationPrecision,43,0.0
+Task B,AdaFusion-RAG,CitationF1,43,0.0
+Task B,BART (multi-doc input),Precision@K†,43,1.0
+Task B,AdaFusion-RAG,Precision@K†,43,0.9866666666666668
+Task A,BART (re-trained),ROUGE-1,43,0.4938687672622781
+Task A,AdaFusion-RAG,ROUGE-1,43,0.3859237253788681
+Task A,BART (re-trained),ROUGE-2,43,0.1748383348941681
+Task A,AdaFusion-RAG,ROUGE-2,43,0.1054541323173995
+Task A,BART (re-trained),ROUGE-L,43,0.2642638449720281
+Task A,AdaFusion-RAG,ROUGE-L,43,0.2075720329754068
+Task A,BART (re-trained),BLEU,43,0.1188187962255642
+Task A,AdaFusion-RAG,BLEU,43,0.060193300340761
+Task A,BART (re-trained),METEOR,43,0.3470941292987591
+Task A,AdaFusion-RAG,METEOR,43,0.2483992361633379
+Task A,BART (re-trained),BERTScore-F1,43,0.6727793648838997
+Task A,AdaFusion-RAG,BERTScore-F1,43,0.6337914735078811
+Task A,BART (re-trained),HallucinationRate,43,0.0966850828729281
+Task A,AdaFusion-RAG,HallucinationRate,43,0.0031796502384737
+Task A,BART (re-trained),FactScore*,43,0.9033149171270718
+Task A,AdaFusion-RAG,FactScore*,43,0.9968203497615262
+Task A,BART (re-trained),QAFactEval*,43,0.4215682262076186
+Task A,AdaFusion-RAG,QAFactEval*,43,0.3376110107986288
+Task A,BART (re-trained),FactualConsistency,43,0.9033149171270718
+Task A,AdaFusion-RAG,FactualConsistency,43,0.9427674826033956
+Ablation,BART (multi-doc input),ROUGE-1,43,0.3596705659147562
+Ablation,BART (multi-doc input),ROUGE-2,43,0.105953366314689
+Ablation,BART (multi-doc input),ROUGE-L,43,0.177379206181503
+Ablation,BART (multi-doc input),BLEU,43,0.0301944225375097
+Ablation,BART (multi-doc input),METEOR,43,0.1639741065132541
+Ablation,BART (multi-doc input),BERTScore-F1,43,0.626289913058281
+Ablation,BART (multi-doc input),HallucinationRate,43,0.0709534368070953
+Ablation,BART (multi-doc input),FactScore*,43,0.9290465631929048
+Ablation,w/o Multi-Criteria,ROUGE-1,43,0.2588047043526532
+Ablation,w/o Multi-Criteria,ROUGE-2,43,0.0645173590324493
+Ablation,w/o Multi-Criteria,ROUGE-L,43,0.1385674697695013
+Ablation,w/o Multi-Criteria,BLEU,43,0.0053965980907129
+Ablation,w/o Multi-Criteria,METEOR,43,0.1077819355066208
+Ablation,w/o Multi-Criteria,BERTScore-F1,43,0.5958142042160034
+Ablation,w/o Multi-Criteria,HallucinationRate,43,0.0149700598802395
+Ablation,w/o Multi-Criteria,FactScore*,43,0.9850299401197604
+Ablation,w/o Fusion,ROUGE-1,43,0.2659681794858741
+Ablation,w/o Fusion,ROUGE-2,43,0.0677752616283054
+Ablation,w/o Fusion,ROUGE-L,43,0.1461866079566373
+Ablation,w/o Fusion,BLEU,43,0.0060482772994584
+Ablation,w/o Fusion,METEOR,43,0.1132660782988036
+Ablation,w/o Fusion,BERTScore-F1,43,0.6065190881490707
+Ablation,w/o Fusion,HallucinationRate,43,0.0
+Ablation,w/o Fusion,FactScore*,43,1.0
+Ablation,w/o Refinement,ROUGE-1,43,0.2589069404130741
+Ablation,w/o Refinement,ROUGE-2,43,0.0690771298710166
+Ablation,w/o Refinement,ROUGE-L,43,0.140465698427329
+Ablation,w/o Refinement,BLEU,43,0.0055822156256332
+Ablation,w/o Refinement,METEOR,43,0.1133245209585595
+Ablation,w/o Refinement,BERTScore-F1,43,0.5936671495437622
+Ablation,w/o Refinement,HallucinationRate,43,0.0123076923076923
+Ablation,w/o Refinement,FactScore*,43,0.9876923076923076
+Ablation,AdaFusion-RAG (Full),ROUGE-1,43,0.2639934171473904
+Ablation,AdaFusion-RAG (Full),ROUGE-2,43,0.066827808148569
+Ablation,AdaFusion-RAG (Full),ROUGE-L,43,0.1410028022754744
+Ablation,AdaFusion-RAG (Full),BLEU,43,0.0050928935483207
+Ablation,AdaFusion-RAG (Full),METEOR,43,0.109786407491083
+Ablation,AdaFusion-RAG (Full),BERTScore-F1,43,0.6000560104846955
+Ablation,AdaFusion-RAG (Full),HallucinationRate,43,0.0
+Ablation,AdaFusion-RAG (Full),FactScore*,43,1.0
+Task B,BART (multi-doc input),ROUGE-1,44,0.3598828737816262
+Task B,AdaFusion-RAG,ROUGE-1,44,0.2751900002920867
+Task B,BART (multi-doc input),ROUGE-2,44,0.1053814624508128
+Task B,AdaFusion-RAG,ROUGE-2,44,0.0801275818220657
+Task B,BART (multi-doc input),ROUGE-L,44,0.1752161780365302
+Task B,AdaFusion-RAG,ROUGE-L,44,0.1509604011473659
+Task B,BART (multi-doc input),BLEU,44,0.0278775869334999
+Task B,AdaFusion-RAG,BLEU,44,0.007056466549804
+Task B,BART (multi-doc input),METEOR,44,0.1639301976208697
+Task B,AdaFusion-RAG,METEOR,44,0.118544317923097
+Task B,BART (multi-doc input),BERTScore-F1,44,0.6242332140604655
+Task B,AdaFusion-RAG,BERTScore-F1,44,0.6030187626679738
+Task B,BART (multi-doc input),HallucinationRate,44,0.0538922155688622
+Task B,AdaFusion-RAG,HallucinationRate,44,0.001953125
+Task B,BART (multi-doc input),FactScore*,44,0.9461077844311376
+Task B,AdaFusion-RAG,FactScore*,44,0.998046875
+Task B,BART (multi-doc input),QAFactEval*,44,0.4348890035923366
+Task B,AdaFusion-RAG,QAFactEval*,44,0.3104280224024622
+Task B,BART (multi-doc input),FactualConsistency,44,0.9461077844311376
+Task B,AdaFusion-RAG,FactualConsistency,44,0.9545246298535772
+Task B,AdaFusion-RAG,CitationPrecision,44,0.0
+Task B,AdaFusion-RAG,CitationF1,44,0.0
+Task B,BART (multi-doc input),Precision@K†,44,1.0
+Task B,AdaFusion-RAG,Precision@K†,44,0.9733333333333332
+Task A,BART (re-trained),ROUGE-1,44,0.4932393926225648
+Task A,AdaFusion-RAG,ROUGE-1,44,0.3887622472109069
+Task A,BART (re-trained),ROUGE-2,44,0.1741987175665585
+Task A,AdaFusion-RAG,ROUGE-2,44,0.1039701594158391
+Task A,BART (re-trained),ROUGE-L,44,0.26434824483773
+Task A,AdaFusion-RAG,ROUGE-L,44,0.2078300987559915
+Task A,BART (re-trained),BLEU,44,0.1188187962255642
+Task A,AdaFusion-RAG,BLEU,44,0.0547813872878266
+Task A,BART (re-trained),METEOR,44,0.347130557760692
+Task A,AdaFusion-RAG,METEOR,44,0.247792389711793
+Task A,BART (re-trained),BERTScore-F1,44,0.6727793648838997
+Task A,AdaFusion-RAG,BERTScore-F1,44,0.6348365977406502
+Task A,BART (re-trained),HallucinationRate,44,0.0953038674033149
+Task A,AdaFusion-RAG,HallucinationRate,44,0.0017182130584192
+Task A,BART (re-trained),FactScore*,44,0.9046961325966852
+Task A,AdaFusion-RAG,FactScore*,44,0.9982817869415808
+Task A,BART (re-trained),QAFactEval*,44,0.4169293037794511
+Task A,AdaFusion-RAG,QAFactEval*,44,0.3262837447710877
+Task A,BART (re-trained),FactualConsistency,44,0.9046961325966852
+Task A,AdaFusion-RAG,FactualConsistency,44,0.9278046820388572
+Ablation,BART (multi-doc input),ROUGE-1,44,0.3593323809834688
+Ablation,BART (multi-doc input),ROUGE-2,44,0.1054499958658741
+Ablation,BART (multi-doc input),ROUGE-L,44,0.1766625915101969
+Ablation,BART (multi-doc input),BLEU,44,0.0301944225375097
+Ablation,BART (multi-doc input),METEOR,44,0.1639741065132541
+Ablation,BART (multi-doc input),BERTScore-F1,44,0.626289913058281
+Ablation,BART (multi-doc input),HallucinationRate,44,0.0665188470066518
+Ablation,BART (multi-doc input),FactScore*,44,0.933481152993348
+Ablation,w/o Multi-Criteria,ROUGE-1,44,0.2827281976087104
+Ablation,w/o Multi-Criteria,ROUGE-2,44,0.0727130358002289
+Ablation,w/o Multi-Criteria,ROUGE-L,44,0.1509022956179944
+Ablation,w/o Multi-Criteria,BLEU,44,0.0078185857261035
+Ablation,w/o Multi-Criteria,METEOR,44,0.1229387704676499
+Ablation,w/o Multi-Criteria,BERTScore-F1,44,0.602251011133194
+Ablation,w/o Multi-Criteria,HallucinationRate,44,0.0
+Ablation,w/o Multi-Criteria,FactScore*,44,1.0
+Ablation,w/o Fusion,ROUGE-1,44,0.2673952589442491
+Ablation,w/o Fusion,ROUGE-2,44,0.0662289431461999
+Ablation,w/o Fusion,ROUGE-L,44,0.1394197869281693
+Ablation,w/o Fusion,BLEU,44,0.0058059053902181
+Ablation,w/o Fusion,METEOR,44,0.115014674534998
+Ablation,w/o Fusion,BERTScore-F1,44,0.6037380009889602
+Ablation,w/o Fusion,HallucinationRate,44,0.0054054054054054
+Ablation,w/o Fusion,FactScore*,44,0.9945945945945946
+Ablation,w/o Refinement,ROUGE-1,44,0.2618186381634404
+Ablation,w/o Refinement,ROUGE-2,44,0.0652565887543139
+Ablation,w/o Refinement,ROUGE-L,44,0.1452019333559776
+Ablation,w/o Refinement,BLEU,44,0.0059667244412767
+Ablation,w/o Refinement,METEOR,44,0.1124754641050267
+Ablation,w/o Refinement,BERTScore-F1,44,0.5975108832120896
+Ablation,w/o Refinement,HallucinationRate,44,0.0
+Ablation,w/o Refinement,FactScore*,44,1.0
+Ablation,AdaFusion-RAG (Full),ROUGE-1,44,0.261031811312656
+Ablation,AdaFusion-RAG (Full),ROUGE-2,44,0.0747173271633441
+Ablation,AdaFusion-RAG (Full),ROUGE-L,44,0.143731298562956
+Ablation,AdaFusion-RAG (Full),BLEU,44,0.0058600730861853
+Ablation,AdaFusion-RAG (Full),METEOR,44,0.1117354558315819
+Ablation,AdaFusion-RAG (Full),BERTScore-F1,44,0.5992194443941117
+Ablation,AdaFusion-RAG (Full),HallucinationRate,44,0.0
+Ablation,AdaFusion-RAG (Full),FactScore*,44,1.0
